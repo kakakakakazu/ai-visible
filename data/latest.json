@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-11-15",
+  "observedAt": "2026-11-22",
   "nRobots": 24,
   "nFull": 20,
   "skipped": 0,
@@ -22,8 +22,8 @@
     "meta-externalagent": 12.5
   },
   "score": {
-    "median": 71,
-    "p25": 66,
+    "median": 69,
+    "p25": 64,
     "p75": 79,
     "min": 19,
     "max": 91
@@ -38,9 +38,9 @@
   "hasMachineReadableDate": 30,
   "poorSemantics": 35,
   "statsPerPage": {
-    "median": 4
+    "median": 3
   },
   "bodyLength": {
-    "median": 4302
+    "median": 4296
   }
 }
