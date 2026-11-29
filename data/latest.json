@@ -1,9 +1,9 @@
 {
-  "observedAt": "2026-11-22",
+  "observedAt": "2026-11-29",
   "nRobots": 24,
-  "nFull": 20,
+  "nFull": 19,
   "skipped": 0,
-  "failed": 4,
+  "failed": 5,
   "method": "robots.txt は全対象から、本文由来の項目は取得を許可されたサイトのみから集計",
   "blockedAny": 16.7,
   "blockedByBot": {
@@ -22,25 +22,25 @@
     "meta-externalagent": 12.5
   },
   "score": {
-    "median": 69,
+    "median": 73,
     "p25": 64,
-    "p75": 79,
+    "p75": 80,
     "min": 19,
     "max": 91
   },
-  "invisibleToAI": 15,
-  "hasStructuredData": 35,
+  "invisibleToAI": 15.8,
+  "hasStructuredData": 31.6,
   "brokenStructuredData": 0,
   "hasLlmsTxt": 0,
-  "hasSitemap": 50,
-  "hasAuthoritativeLinks": 20,
-  "noExternalLinks": 5,
-  "hasMachineReadableDate": 30,
-  "poorSemantics": 35,
+  "hasSitemap": 52.6,
+  "hasAuthoritativeLinks": 21.1,
+  "noExternalLinks": 5.3,
+  "hasMachineReadableDate": 26.3,
+  "poorSemantics": 42.1,
   "statsPerPage": {
-    "median": 3
+    "median": 7
   },
   "bodyLength": {
-    "median": 4296
+    "median": 4076
   }
 }
