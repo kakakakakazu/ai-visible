@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-06",
+  "observedAt": "2026-12-14",
   "nRobots": 24,
   "nFull": 20,
   "skipped": 0,
@@ -22,13 +22,13 @@
     "meta-externalagent": 12.5
   },
   "score": {
-    "median": 74,
+    "median": 73,
     "p25": 66,
     "p75": 82,
     "min": 19,
     "max": 91
   },
-  "invisibleToAI": 10,
+  "invisibleToAI": 15,
   "hasStructuredData": 35,
   "brokenStructuredData": 0,
   "hasLlmsTxt": 0,
@@ -38,9 +38,9 @@
   "hasMachineReadableDate": 30,
   "poorSemantics": 40,
   "statsPerPage": {
-    "median": 7
+    "median": 5
   },
   "bodyLength": {
-    "median": 4088
+    "median": 4112
   }
 }
