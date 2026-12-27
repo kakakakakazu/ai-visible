@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-20",
+  "observedAt": "2026-12-27",
   "nRobots": 24,
   "nFull": 20,
   "skipped": 0,
@@ -41,6 +41,6 @@
     "median": 5
   },
   "bodyLength": {
-    "median": 4121
+    "median": 4238
   }
 }
